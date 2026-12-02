@@ -3137,9 +3137,9 @@ dependencies = [
 
 [[package]]
 name = "pact-broker-cli"
-version = "1.0.0"
+version = "1.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d65422138d3ef5c42f43770cbad79d0e714077ce166238a92af7d3f26b1e64b1"
+checksum = "304e6f28ae4f403dfbe851ddeb913cb49428569f093b29227111c0b84362c3fe"
 dependencies = [
  "anyhow",
  "async-trait",
