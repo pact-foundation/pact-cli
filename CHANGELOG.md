@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.1] _2026-12-03_
+
+### 🧩 Bundled CLIs
+
+- _(deps)_ Update rust crate pact_verifier_cli to [v1.5.2](https://github.com/pact-foundation/pact-reference/releases/tag/pact_verifier_cli-v1.5.2)
+- _(deps)_ Update rust crate pact-broker-cli to [v1.0.1](https://github.com/pact-foundation/pact-broker-cli/releases/tag/v1.0.1)
+
+### 📚 Documentation
+
+- Note v1.0.0 has no breaking changes
+
+
 ## [1.0.0] _2026-11-23_
 
 > [!NOTE]
