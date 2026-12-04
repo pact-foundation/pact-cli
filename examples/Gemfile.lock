@@ -15,7 +15,7 @@ GEM
     faraday-retry (2.4.0)
       faraday (~> 2.0)
     find_a_port (1.0.1)
-    json (3.1.0)
+    json (3.2.0)
     jsonpath (1.1.5)
       multi_json
     logger (1.7.0)
@@ -124,7 +124,7 @@ GEM
     string_pattern (2.5.0)
       regexp_parser (~> 2.5, >= 2.5.0)
     thor (1.5.0)
-    tilt (2.9.0)
+    tilt (2.10.0)
     timeout (0.6.1)
     uri (1.1.2)
     webrick (1.9.2)
