@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.2] _2026-12-22_
+
+### 📦 Other
+
+- Revert "docs: enable Scarf telemetry pixel for pact-cli (PACT-7007) ([#86](https://github.com/pact-foundation/pact-cli/issues/86))"
+- Revert "chore: update distribution links ([#88](https://github.com/pact-foundation/pact-cli/issues/88))"
+
+
 ## [1.0.1] _2026-12-03_
 
 ### 🧩 Bundled CLIs
